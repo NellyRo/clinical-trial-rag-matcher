@@ -1,0 +1,1888 @@
+{
+  "generated_utc": "2026-11-28T02:59:34+00:00",
+  "trials_indexed": 400,
+  "chunks_indexed": 5730,
+  "benchmark": {
+    "pairs": 30,
+    "eligible": 20,
+    "conflict": 10,
+    "file": "benchmark/benchmark_pairs.json"
+  },
+  "settings": {
+    "k": 5,
+    "top_chunks_per_trial": 3,
+    "candidate_pool": 50,
+    "index": "faiss.IndexFlatIP on L2-normalised embeddings (cosine)"
+  },
+  "models": {
+    "minilm": {
+      "name": "sentence-transformers/all-MiniLM-L6-v2",
+      "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "pubmedbert": {
+      "name": "pritamdeka/S-PubMedBert-MS-MARCO",
+      "revision": "96786c7024f95c5aac7f2b9a18086c7b97b23036"
+    }
+  },
+  "configs": {
+    "dense": "Dense (all criteria)",
+    "dense_sections": "Dense (inclusion-only)",
+    "hybrid": "Hybrid: dense + rule guardrails"
+  },
+  "results": {
+    "minilm": {
+      "dense": {
+        "recall_at_5": 0.4,
+        "mrr": 0.3224,
+        "exclusion_conflict_precision": 0.6667,
+        "annotated_pairs_in_top5": 12,
+        "conflict_leakage_at_5": 0.4
+      },
+      "dense_sections": {
+        "recall_at_5": 0.4,
+        "mrr": 0.3055,
+        "exclusion_conflict_precision": 0.6154,
+        "annotated_pairs_in_top5": 13,
+        "conflict_leakage_at_5": 0.5
+      },
+      "hybrid": {
+        "recall_at_5": 0.25,
+        "mrr": 0.2522,
+        "exclusion_conflict_precision": 0.8333,
+        "annotated_pairs_in_top5": 6,
+        "conflict_leakage_at_5": 0.1,
+        "guardrail_flag_precision": 0.5714,
+        "guardrail_flag_recall": 0.8,
+        "guardrail_false_rejections_of_eligible": 6
+      }
+    },
+    "pubmedbert": {
+      "dense": {
+        "recall_at_5": 0.3,
+        "mrr": 0.2575,
+        "exclusion_conflict_precision": 0.6667,
+        "annotated_pairs_in_top5": 9,
+        "conflict_leakage_at_5": 0.3
+      },
+      "dense_sections": {
+        "recall_at_5": 0.25,
+        "mrr": 0.2542,
+        "exclusion_conflict_precision": 0.625,
+        "annotated_pairs_in_top5": 8,
+        "conflict_leakage_at_5": 0.3
+      },
+      "hybrid": {
+        "recall_at_5": 0.3,
+        "mrr": 0.264,
+        "exclusion_conflict_precision": 0.8571,
+        "annotated_pairs_in_top5": 7,
+        "conflict_leakage_at_5": 0.1,
+        "guardrail_flag_precision": 0.5714,
+        "guardrail_flag_recall": 0.8,
+        "guardrail_false_rejections_of_eligible": 6
+      }
+    }
+  },
+  "per_pair": [
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": 94,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": 82,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 12,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": 42,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": 14,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": 118,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": 5,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 17,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": 5,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 16,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 42,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": 29,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": 7,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 64,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": 31,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": 13,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": 18,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": 7,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": 6,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": 69,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": 61,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": 75,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 11,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": 57,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": 74,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": 133,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 16,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 18,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 17,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": 14,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": 126,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 35,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": 35,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": 85,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": 4,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": 8,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": 108,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "dense_sections",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": 80,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 8,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 12,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 16,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 9,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 16,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "minilm",
+      "config": "hybrid",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": 52,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": 39,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 18,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": 22,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": 195,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": 17,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 9,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 15,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 27,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": 11,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": 58,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 12,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": 59,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": 19,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": 114,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": 3,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": 69,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": 4,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": 11,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": 98,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": 46,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": 84,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 24,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": 38,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": 170,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": 14,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 7,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 8,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": 5,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 13,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 17,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": 8,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": 52,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": 228,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 19,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": 56,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": 11,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": 85,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": 4,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": 113,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": 77,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": 7,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "dense_sections",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": 114,
+      "in_top5": false,
+      "flagged": null
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E01",
+      "label": "eligible",
+      "nct_id": "NCT04304963",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E02",
+      "label": "eligible",
+      "nct_id": "NCT01655134",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E03",
+      "label": "eligible",
+      "nct_id": "NCT07268807",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E04",
+      "label": "eligible",
+      "nct_id": "NCT05373212",
+      "rank": 11,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E05",
+      "label": "eligible",
+      "nct_id": "NCT05613400",
+      "rank": 14,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E06",
+      "label": "eligible",
+      "nct_id": "NCT03476187",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E07",
+      "label": "eligible",
+      "nct_id": "NCT00325364",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E08",
+      "label": "eligible",
+      "nct_id": "NCT03689374",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E09",
+      "label": "eligible",
+      "nct_id": "NCT05018416",
+      "rank": 4,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E10",
+      "label": "eligible",
+      "nct_id": "NCT01217892",
+      "rank": 6,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E11",
+      "label": "eligible",
+      "nct_id": "NCT07837258",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E12",
+      "label": "eligible",
+      "nct_id": "NCT07534163",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E13",
+      "label": "eligible",
+      "nct_id": "NCT03862963",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E14",
+      "label": "eligible",
+      "nct_id": "NCT04364685",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E15",
+      "label": "eligible",
+      "nct_id": "NCT01499108",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E16",
+      "label": "eligible",
+      "nct_id": "NCT01474525",
+      "rank": 2,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E17",
+      "label": "eligible",
+      "nct_id": "NCT03235843",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E18",
+      "label": "eligible",
+      "nct_id": "NCT02881164",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E19",
+      "label": "eligible",
+      "nct_id": "NCT02320721",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "E20",
+      "label": "eligible",
+      "nct_id": "NCT06473532",
+      "rank": 10,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C01",
+      "label": "conflict",
+      "nct_id": "NCT01028963",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C02",
+      "label": "conflict",
+      "nct_id": "NCT01512849",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C03",
+      "label": "conflict",
+      "nct_id": "NCT03557138",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C04",
+      "label": "conflict",
+      "nct_id": "NCT04237311",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C05",
+      "label": "conflict",
+      "nct_id": "NCT06114134",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C06",
+      "label": "conflict",
+      "nct_id": "NCT00277875",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C07",
+      "label": "conflict",
+      "nct_id": "NCT02087826",
+      "rank": null,
+      "in_top5": false,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C08",
+      "label": "conflict",
+      "nct_id": "NCT01918345",
+      "rank": 1,
+      "in_top5": true,
+      "flagged": false
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C09",
+      "label": "conflict",
+      "nct_id": "NCT04710940",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    },
+    {
+      "model": "pubmedbert",
+      "config": "hybrid",
+      "pair_id": "C10",
+      "label": "conflict",
+      "nct_id": "NCT05613400",
+      "rank": null,
+      "in_top5": false,
+      "flagged": true
+    }
+  ]
+}

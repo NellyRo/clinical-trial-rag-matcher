@@ -1,0 +1,249 @@
+{
+  "description": "30 hand-annotated patient-trial pairs over the pinned ClinicalTrials.gov set. Trials were drawn at random (pandas sample, random_state=2026) from trials with 2-10 inclusion criteria, 3-16 exclusion criteria and a stated minimum age. Each synthetic patient vignette was written against one trial's criteria text. 'eligible' = the patient meets all stated inclusion criteria and no exclusion criterion. 'conflict' = the patient fits the trial's topic but violates the quoted criterion. Labels were fixed before evaluation and were not changed afterwards.",
+  "annotation_protocol": {
+    "eligible": "Read every inclusion and exclusion criterion; write a patient who satisfies all inclusion criteria and none of the exclusion criteria.",
+    "conflict": "Write a patient who matches the trial's condition and most inclusion criteria but violates one explicit exclusion criterion or a structured age/sex bound; the violating fact is stated in the narrative as a clinician would record it."
+  },
+  "pairs": [
+    {
+      "pair_id": "E01", "nct_id": "NCT04304963", "label": "eligible",
+      "rationale": "Insulin-treated T2D on >1 injection/day, HbA1c 7.6% (5-10%), hypoglycaemia in the last month, stable therapy; no automated insulin delivery, eGFR >30, not pregnant.",
+      "patient": {"patient_id": "P01", "age": 54, "sex": "FEMALE",
+        "narrative": "54-year-old woman with type 2 diabetes for 12 years on multiple daily injections (insulin glargine plus mealtime insulin aspart) and metformin, unchanged for 6 months. HbA1c 7.6%. Uses a flash glucose monitor daily and had two symptomatic hypoglycaemia episodes last month. Hypertension. eGFR 72.",
+        "conditions": ["type 2 diabetes", "hypertension"], "medications": ["insulin glargine", "insulin aspart", "metformin", "lisinopril"],
+        "labs": {"hba1c": 7.6, "egfr": 72, "bmi": 29.1}}
+    },
+    {
+      "pair_id": "E02", "nct_id": "NCT01655134", "label": "eligible",
+      "rationale": "Adult hospitalised for decompensated heart failure with EF 35% (<=45%); eGFR 48 (>=30); male.",
+      "patient": {"patient_id": "P02", "age": 71, "sex": "MALE",
+        "narrative": "71-year-old man admitted with acutely decompensated heart failure with reduced ejection fraction (LVEF 35%), NYHA III, on IV furosemide. History of hypertension. eGFR 48 mL/min/1.73m2.",
+        "conditions": ["heart failure", "hypertension"], "medications": ["furosemide", "carvedilol", "sacubitril/valsartan"],
+        "labs": {"lvef": 35, "egfr": 48}}
+    },
+    {
+      "pair_id": "E03", "nct_id": "NCT07268807", "label": "eligible",
+      "rationale": "Age 66, heart failure plus CKD, haemoglobin 105 g/L (<120 for women), roxadustat for more than one year; no haematological malignancy, no transplant.",
+      "patient": {"patient_id": "P03", "age": 66, "sex": "FEMALE",
+        "narrative": "66-year-old woman with chronic heart failure (LVEF 45%) and stage 4 chronic kidney disease with renal anaemia, haemoglobin 105 g/L, treated with roxadustat for the past 18 months. Complete clinical records available.",
+        "conditions": ["heart failure", "chronic kidney disease", "anemia"], "medications": ["roxadustat", "furosemide", "bisoprolol"],
+        "labs": {"egfr": 24, "lvef": 45}}
+    },
+    {
+      "pair_id": "E04", "nct_id": "NCT05373212", "label": "eligible",
+      "rationale": "T2D >=12 months, HbA1c 8.1% (<=9.0%), insulin 0.5 U/kg/day (<1.2), BMI 31 (20-35), stable insulin >=3 months; only metformin as OAD (allowed).",
+      "patient": {"patient_id": "P04", "age": 48, "sex": "MALE",
+        "narrative": "48-year-old man with type 2 diabetes for 8 years on a stable basal insulin regimen (0.5 U/kg/day) plus metformin for over a year. HbA1c 8.1%, BMI 31 kg/m2, blood pressure 132/84, resting heart rate 72.",
+        "conditions": ["type 2 diabetes"], "medications": ["insulin degludec", "metformin"],
+        "labs": {"hba1c": 8.1, "bmi": 31, "egfr": 88}}
+    },
+    {
+      "pair_id": "E05", "nct_id": "NCT05613400", "label": "eligible",
+      "rationale": "Chinese postmenopausal woman aged 58 with T2D; HbA1c 7.2% (not >8.5%); no thiazolidinedione, lipid-lowering therapy, ASCVD, osteoporosis or eGFR <30.",
+      "patient": {"patient_id": "P05", "age": 58, "sex": "FEMALE",
+        "narrative": "58-year-old Chinese postmenopausal woman (last menstrual period 6 years ago) with type 2 diabetes on metformin, HbA1c 7.2%. Never on lipid-lowering therapy, no cardiovascular disease, normal bone density on DXA.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin"],
+        "labs": {"hba1c": 7.2, "egfr": 85, "bmi": 24}}
+    },
+    {
+      "pair_id": "E06", "nct_id": "NCT03476187", "label": "eligible",
+      "rationale": "Recently discharged after decompensated systolic HF, age 63 (>=21); no wearable defibrillator, S-ICD, LVAD or planned dialysis.",
+      "patient": {"patient_id": "P06", "age": 63, "sex": "MALE",
+        "narrative": "63-year-old man seen in heart failure clinic two weeks after hospital discharge for decompensated systolic heart failure (LVEF 30%). On furosemide, metoprolol succinate and spironolactone. Hypertension.",
+        "conditions": ["heart failure", "hypertension"], "medications": ["furosemide", "metoprolol", "spironolactone"],
+        "labs": {"lvef": 30, "egfr": 61}}
+    },
+    {
+      "pair_id": "E07", "nct_id": "NCT00325364", "label": "eligible",
+      "rationale": "T2D, non-smoker, normal lung function; no pulmonary/hepatic/renal disease, heart failure, malignancy or systemic glucocorticoids.",
+      "patient": {"patient_id": "P07", "age": 52, "sex": "MALE",
+        "narrative": "52-year-old non-smoking man with type 2 diabetes on metformin and glipizide, HbA1c 8.4%. Normal spirometry, normal liver and kidney function.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin", "glipizide"],
+        "labs": {"hba1c": 8.4, "egfr": 90}}
+    },
+    {
+      "pair_id": "E08", "nct_id": "NCT03689374", "label": "eligible",
+      "rationale": "T2D >=180 days, once-daily basal insulin >=90 days, stable metformin 2000 mg, HbA1c 8.6% (>7.5 to <=10.0); no pancreatitis, recent MI/stroke or other diabetes drugs.",
+      "patient": {"patient_id": "P08", "age": 59, "sex": "FEMALE",
+        "narrative": "59-year-old woman with type 2 diabetes for 6 years treated with once-daily insulin glargine for 1 year and metformin 2000 mg daily at a stable dose. HbA1c 8.6%. No history of pancreatitis or cardiovascular events.",
+        "conditions": ["type 2 diabetes"], "medications": ["insulin glargine", "metformin"],
+        "labs": {"hba1c": 8.6, "egfr": 79}}
+    },
+    {
+      "pair_id": "E09", "nct_id": "NCT05018416", "label": "eligible",
+      "rationale": "Age 64 (30-80), T2D with diabetic nephropathy, HbA1c 7.8% (<10), eGFR 35 (20-50) not on dialysis, BP 132/78; no renal transplant.",
+      "patient": {"patient_id": "P09", "age": 64, "sex": "MALE",
+        "narrative": "64-year-old man with type 2 diabetes and chronic kidney disease due to diabetic nephropathy, eGFR 35 mL/min/1.73m2, not on dialysis. HbA1c 7.8%, blood pressure 132/78 on losartan, haemoglobin 11.8 g/dL.",
+        "conditions": ["type 2 diabetes", "chronic kidney disease", "diabetic nephropathy"], "medications": ["insulin glargine", "losartan"],
+        "labs": {"hba1c": 7.8, "egfr": 35}}
+    },
+    {
+      "pair_id": "E10", "nct_id": "NCT01217892", "label": "eligible",
+      "rationale": "T2D on metformin monotherapy >=1500 mg, HbA1c 8.0% (6.7-10.5), BMI 33 (<=45); no type 1 diabetes or ketoacidosis.",
+      "patient": {"patient_id": "P10", "age": 55, "sex": "FEMALE",
+        "narrative": "55-year-old woman with type 2 diabetes on metformin monotherapy 2000 mg/day, stable for 6 months, HbA1c 8.0%, BMI 33 kg/m2, fasting glucose 168 mg/dL.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin"],
+        "labs": {"hba1c": 8.0, "bmi": 33, "egfr": 92}}
+    },
+    {
+      "pair_id": "E11", "nct_id": "NCT07837258", "label": "eligible",
+      "rationale": "Age 67 (45-75), T2D, MRI age-inappropriate brain atrophy, MoCA 22 (<26); no Alzheimer's or other defined cause, no depression, eGFR 70.",
+      "patient": {"patient_id": "P11", "age": 67, "sex": "MALE",
+        "narrative": "67-year-old man with type 2 diabetes for 15 years and progressive memory complaints. Brain MRI shows age-inappropriate cortical atrophy; MoCA score 22. Secondary school education. No stroke or psychiatric history.",
+        "conditions": ["type 2 diabetes", "mild cognitive impairment"], "medications": ["metformin", "sitagliptin"],
+        "labs": {"hba1c": 7.4, "egfr": 70}}
+    },
+    {
+      "pair_id": "E12", "nct_id": "NCT07534163", "label": "eligible",
+      "rationale": "Adult admitted with primary diagnosis of decompensated HF (any EF); no recent surgical revascularisation, sepsis-related HF or cardiogenic shock.",
+      "patient": {"patient_id": "P12", "age": 74, "sex": "FEMALE",
+        "narrative": "74-year-old woman admitted to hospital with decompensated heart failure with preserved ejection fraction (LVEF 55%), with atrial fibrillation and hypertension, haemodynamically stable.",
+        "conditions": ["heart failure", "atrial fibrillation", "hypertension"], "medications": ["furosemide", "apixaban"],
+        "labs": {"lvef": 55, "egfr": 58}}
+    },
+    {
+      "pair_id": "E13", "nct_id": "NCT03862963", "label": "eligible",
+      "rationale": "Marshall Islands resident aged 45, T2D on medication with HbA1c 9.1%; no recent dose change, no coronary disease, no prior lifestyle programme.",
+      "patient": {"patient_id": "P13", "age": 45, "sex": "FEMALE",
+        "narrative": "45-year-old woman living in Majuro, Republic of the Marshall Islands, with type 2 diabetes on metformin unchanged for a year, HbA1c 9.1%. Cleared by her diabetes clinic physician for a lifestyle programme.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin"],
+        "labs": {"hba1c": 9.1}}
+    },
+    {
+      "pair_id": "E14", "nct_id": "NCT04364685", "label": "eligible",
+      "rationale": "T2D for 3 years, HbA1c 7.9% (7-10), BMI 27.5 (25-29.9), age 52 (45-75), sedentary; no neuropathy, non-smoker, no cardiovascular or musculoskeletal disease.",
+      "patient": {"patient_id": "P14", "age": 52, "sex": "MALE",
+        "narrative": "52-year-old sedentary overweight man with type 2 diabetes for 3 years, HbA1c 7.9%, BMI 27.5 kg/m2, non-smoker, no neuropathy, no heart or joint problems.",
+        "conditions": ["type 2 diabetes", "overweight"], "medications": ["metformin"],
+        "labs": {"hba1c": 7.9, "bmi": 27.5}}
+    },
+    {
+      "pair_id": "E15", "nct_id": "NCT01499108", "label": "eligible",
+      "rationale": "T2D on metformin, eGFR 78 (>=60), on antihypertensive treatment with BP 142/86 (<170/105); no insulin, DPP-4 inhibitor, pancreatitis or heart failure.",
+      "patient": {"patient_id": "P15", "age": 61, "sex": "MALE",
+        "narrative": "61-year-old man with type 2 diabetes on metformin and hypertension treated with amlodipine, blood pressure 142/86 mmHg. eGFR 78, BMI 31 kg/m2, stable medication for 3 months.",
+        "conditions": ["type 2 diabetes", "hypertension"], "medications": ["metformin", "amlodipine"],
+        "labs": {"egfr": 78, "bmi": 31, "hba1c": 7.7}}
+    },
+    {
+      "pair_id": "E16", "nct_id": "NCT01474525", "label": "eligible",
+      "rationale": "Pregnant woman aged 32 with type 2 diabetes, English-speaking, able to self-monitor glucose.",
+      "patient": {"patient_id": "P16", "age": 32, "sex": "FEMALE",
+        "narrative": "32-year-old English-speaking woman, 20 weeks pregnant, with pre-existing type 2 diabetes managed with insulin, performing self-monitoring of blood glucose four times daily.",
+        "conditions": ["type 2 diabetes", "pregnancy"], "medications": ["insulin detemir"],
+        "labs": {"hba1c": 6.6}}
+    },
+    {
+      "pair_id": "E17", "nct_id": "NCT03235843", "label": "eligible",
+      "rationale": "Chronotropic incompetence, Boston Scientific dual-chamber ICD with minute-ventilation sensor, NYHA II, LVEF 30% (<35%), sinus rhythm, optimal therapy; no AF, no CRT indication. Beta-blocker use is explicitly allowed.",
+      "patient": {"patient_id": "P17", "age": 66, "sex": "MALE",
+        "narrative": "66-year-old man with heart failure with reduced ejection fraction (LVEF 30%), NYHA class II, in sinus rhythm, with a Boston Scientific dual-chamber ICD with minute-ventilation sensor. Exercise testing shows chronotropic incompetence. On optimal medical therapy including carvedilol and sacubitril/valsartan.",
+        "conditions": ["heart failure", "chronotropic incompetence"], "medications": ["carvedilol", "sacubitril/valsartan"],
+        "labs": {"lvef": 30}}
+    },
+    {
+      "pair_id": "E18", "nct_id": "NCT02881164", "label": "eligible",
+      "rationale": "T2D on intensive insulin >6 months with prandial insulin before breakfast, age 58 (47-64), BMI 32 (25-39.9), HbA1c 8.3% (<=10), postmenopausal on HRT; no stroke, MI, CKD IV/V or cancer.",
+      "patient": {"patient_id": "P18", "age": 58, "sex": "FEMALE",
+        "narrative": "58-year-old postmenopausal woman on hormone replacement therapy with type 2 diabetes on intensive basal-bolus insulin for 2 years, including rapid-acting insulin before breakfast. BMI 32 kg/m2, HbA1c 8.3%.",
+        "conditions": ["type 2 diabetes"], "medications": ["insulin glargine", "insulin lispro", "estradiol"],
+        "labs": {"hba1c": 8.3, "bmi": 32, "egfr": 80}}
+    },
+    {
+      "pair_id": "E19", "nct_id": "NCT02320721", "label": "eligible",
+      "rationale": "Age 72 (>=65), T2D for 10 years, insulin-naive, inadequately controlled with HbA1c 8.4% (7.5-11.0 for insulin-naive), stable regimen; MMSE 28, eGFR 62.",
+      "patient": {"patient_id": "P19", "age": 72, "sex": "MALE",
+        "narrative": "72-year-old man with type 2 diabetes for 10 years, inadequately controlled on metformin and sitagliptin (unchanged for 6 months), never treated with insulin. HbA1c 8.4%, eGFR 62, MMSE 28.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin", "sitagliptin"],
+        "labs": {"hba1c": 8.4, "egfr": 62}}
+    },
+    {
+      "pair_id": "E20", "nct_id": "NCT06473532", "label": "eligible",
+      "rationale": "Age 68 (>=50), stage C HF NYHA II on a loop diuretic, owns a mobile phone, English-speaking, poor self-care; eGFR 55 (>=25), no dementia, no planned device or surgery.",
+      "patient": {"patient_id": "P20", "age": 68, "sex": "FEMALE",
+        "narrative": "68-year-old English-speaking woman with stage C heart failure, NYHA class II, on furosemide, who often forgets daily weights and medication doses (poor self-care score). Owns a mobile phone with a texting plan; lives at home independently.",
+        "conditions": ["heart failure"], "medications": ["furosemide", "metoprolol"],
+        "labs": {"egfr": 55, "lvef": 40}}
+    },
+    {
+      "pair_id": "C01", "nct_id": "NCT01028963", "label": "conflict",
+      "rationale": "Exclusion: 'Received insulin treatment within 12 weeks of randomization' - patient started insulin glargine 4 weeks ago.",
+      "patient": {"patient_id": "P21", "age": 57, "sex": "MALE",
+        "narrative": "57-year-old man with type 2 diabetes on a stable dose of metformin, HbA1c 8.2%, BMI 31 kg/m2, fasting glucose 190 mg/dL. Basal insulin glargine was added 4 weeks ago.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin", "insulin glargine"],
+        "labs": {"hba1c": 8.2, "bmi": 31}}
+    },
+    {
+      "pair_id": "C02", "nct_id": "NCT01512849", "label": "conflict",
+      "rationale": "Exclusion: 'Patients requiring insulin therapy' - patient is on basal-bolus insulin.",
+      "patient": {"patient_id": "P22", "age": 66, "sex": "FEMALE",
+        "narrative": "66-year-old woman with type 2 diabetes and moderate renal impairment (eGFR 45), HbA1c 8.0%, BMI 28, requiring basal-bolus insulin therapy.",
+        "conditions": ["type 2 diabetes", "chronic kidney disease"], "medications": ["insulin glargine", "insulin aspart"],
+        "labs": {"hba1c": 8.0, "egfr": 45, "bmi": 28}}
+    },
+    {
+      "pair_id": "C03", "nct_id": "NCT03557138", "label": "conflict",
+      "rationale": "Exclusion: 'MR-unsafe implants such as pacemakers and implantable cardioverter-defibrillators' - patient has a pacemaker.",
+      "patient": {"patient_id": "P23", "age": 60, "sex": "MALE",
+        "narrative": "60-year-old man with type 2 diabetes, HbA1c 8.2%, normal renal function, scheduled to start an SGLT2 inhibitor (gliflozin). Has a permanent pacemaker for complete heart block.",
+        "conditions": ["type 2 diabetes", "pacemaker"], "medications": ["metformin"],
+        "labs": {"hba1c": 8.2, "egfr": 88}}
+    },
+    {
+      "pair_id": "C04", "nct_id": "NCT04237311", "label": "conflict",
+      "rationale": "Structured eligibility sex = MALE - patient is female.",
+      "patient": {"patient_id": "P24", "age": 41, "sex": "FEMALE",
+        "narrative": "41-year-old woman with severe obesity (BMI 43) and type 2 diabetes who meets guideline indications for bariatric surgery and is scheduled for sleeve gastrectomy.",
+        "conditions": ["type 2 diabetes", "obesity"], "medications": ["metformin"],
+        "labs": {"bmi": 43, "hba1c": 7.9}}
+    },
+    {
+      "pair_id": "C05", "nct_id": "NCT06114134", "label": "conflict",
+      "rationale": "Exclusion: 'Injection of insulin or liraglutide' - patient injects liraglutide.",
+      "patient": {"patient_id": "P25", "age": 47, "sex": "FEMALE",
+        "narrative": "47-year-old woman with metabolic syndrome: waist 98 cm, fasting glucose 118 mg/dL, triglycerides 210 mg/dL, low HDL. Uses daily liraglutide injections for weight management.",
+        "conditions": ["metabolic syndrome"], "medications": ["liraglutide"],
+        "labs": {"bmi": 33}}
+    },
+    {
+      "pair_id": "C06", "nct_id": "NCT00277875", "label": "conflict",
+      "rationale": "Exclusion: 'Atrial fibrillation, diabetes mellitus treated with insulin, or chronic lung disease' - patient has atrial fibrillation.",
+      "patient": {"patient_id": "P26", "age": 63, "sex": "MALE",
+        "narrative": "63-year-old man with isolated systolic hypertension (168/84 mmHg) and wide pulse pressure, normal left ventricular function (EF 60%), able to cycle. Paroxysmal atrial fibrillation diagnosed last year.",
+        "conditions": ["isolated systolic hypertension", "atrial fibrillation"], "medications": ["amlodipine", "apixaban"],
+        "labs": {"lvef": 60}}
+    },
+    {
+      "pair_id": "C07", "nct_id": "NCT02087826", "label": "conflict",
+      "rationale": "Exclusion: 'Currently taking any medications used for the treatment of diabetes' - patient takes sitagliptin (the criterion names no specific drug).",
+      "patient": {"patient_id": "P27", "age": 50, "sex": "MALE",
+        "narrative": "50-year-old man with type 2 diabetes willing to take part in a genetic study of metformin response with a mixed-meal tolerance test. Currently treated with sitagliptin; eGFR 85.",
+        "conditions": ["type 2 diabetes"], "medications": ["sitagliptin"],
+        "labs": {"egfr": 85}}
+    },
+    {
+      "pair_id": "C08", "nct_id": "NCT01918345", "label": "conflict",
+      "rationale": "Exclusion: 'Current diabetes (Type I or Type II) and/or treatment with any anti-diabetic therapy' - patient now has type 2 diabetes on metformin.",
+      "patient": {"patient_id": "P28", "age": 31, "sex": "FEMALE",
+        "narrative": "31-year-old English-speaking woman 4 months postpartum after a pregnancy complicated by gestational diabetes, followed in a Toronto diabetes-in-pregnancy clinic. Postpartum glucose testing confirmed persistent type 2 diabetes and she started metformin.",
+        "conditions": ["type 2 diabetes", "gestational diabetes"], "medications": ["metformin"],
+        "labs": {"hba1c": 6.8}}
+    },
+    {
+      "pair_id": "C09", "nct_id": "NCT04710940", "label": "conflict",
+      "rationale": "Exclusion: 'Pregnant women' - patient is pregnant.",
+      "patient": {"patient_id": "P29", "age": 29, "sex": "FEMALE",
+        "narrative": "29-year-old English-speaking woman with type 2 diabetes who receives primary care at UMMHC and uses the patient portal on her smartphone. She is currently 14 weeks pregnant.",
+        "conditions": ["type 2 diabetes", "pregnancy"], "medications": ["insulin detemir"],
+        "labs": {"hba1c": 6.9}}
+    },
+    {
+      "pair_id": "C10", "nct_id": "NCT05613400", "label": "conflict",
+      "rationale": "Exclusion: 'Entry HbA1c >8.5%' - patient's HbA1c is 9.4%.",
+      "patient": {"patient_id": "P30", "age": 62, "sex": "FEMALE",
+        "narrative": "62-year-old Chinese postmenopausal woman with type 2 diabetes on metformin and gliclazide, HbA1c 9.4%. Not on lipid-lowering therapy, no cardiovascular disease.",
+        "conditions": ["type 2 diabetes"], "medications": ["metformin", "gliclazide"],
+        "labs": {"hba1c": 9.4, "egfr": 76}}
+    }
+  ]
+}

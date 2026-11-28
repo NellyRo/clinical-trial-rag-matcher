@@ -1,0 +1,28 @@
+{
+  "trials": 400,
+  "trials_with_inclusion_and_exclusion": 390,
+  "trials_without_any_criteria": 5,
+  "criteria_total": 5330,
+  "inclusion_criteria": 2054,
+  "exclusion_criteria": 3276,
+  "median_inclusion_per_trial": 4.0,
+  "median_exclusion_per_trial": 6.0,
+  "sex": {
+    "ALL": 377,
+    "MALE": 15,
+    "FEMALE": 8
+  },
+  "with_min_age": 381,
+  "with_max_age": 199,
+  "overall_status": {
+    "COMPLETED": 245,
+    "UNKNOWN": 60,
+    "RECRUITING": 31,
+    "TERMINATED": 19,
+    "ACTIVE_NOT_RECRUITING": 19,
+    "NOT_YET_RECRUITING": 14,
+    "WITHDRAWN": 9,
+    "ENROLLING_BY_INVITATION": 2,
+    "SUSPENDED": 1
+  }
+}
