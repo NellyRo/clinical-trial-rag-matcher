@@ -261,3 +261,7 @@ for r in index.match(patient, k=5, mode="hybrid"):
 * **ClinicalTrials.gov** data are provided by the U.S. National Library of Medicine; see the [ClinicalTrials.gov terms](https://clinicaltrials.gov/about-site/terms-conditions).
 * **`sentence-transformers/all-MiniLM-L6-v2`** (revision `1110a243`): Apache-2.0.
 * **`pritamdeka/S-PubMedBert-MS-MARCO`** (revision `96786c70`): **CC BY-NC 2.0, non-commercial use only**.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Nelly Eke Okoroafo. The MIT License covers the code only. The datasets and pretrained models it downloads remain under their own licences and terms of use, as listed above.
