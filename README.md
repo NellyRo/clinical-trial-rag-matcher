@@ -1,5 +1,17 @@
 # Clinical Trial Matching with Retrieval + Eligibility Guardrails
 
+## At a glance
+
+| | |
+|---|---|
+| **Question** | Can rule-based eligibility checks stop semantic search from recommending clinical trials a patient is excluded from? |
+| **Data** | 400 type 2 diabetes and heart-failure trials from the ClinicalTrials.gov API v2; 30 hand-annotated patient-trial pairs. |
+| **Methods** | Sentence embeddings (MiniLM, S-PubMedBert) with FAISS retrieval, eligibility guardrails (age, sex, exclusion terms with negation, lab thresholds), grounded criterion snippets. |
+| **Key result** | Guardrails cut excluded trials appearing in the top 5 from **30–40% to 10%** and raised Exclusion-Conflict Precision from 0.67 to **0.83–0.86**, at the cost of 6 false rejections of eligible patients. |
+| **Engineering** | 21 tests (criteria parsing, exclusion filtering, grounded results), Docker. |
+
+![Dense vs hybrid retrieval](reports/retrieval_comparison.png)
+
 A reproducible, CPU-only pipeline that matches patient profiles to **real ClinicalTrials.gov eligibility criteria**. It does this in four steps:
 
 1. **downloads** 400 type 2 diabetes and heart-failure trials from the official ClinicalTrials.gov REST API v2, pinned and SHA-256 verified;
